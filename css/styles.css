@@ -1,6 +1,6 @@
 /* ========== Base Styles ========== */
 body {
-  font-family: 'Inter', Georgia, system-ui, serif;
+  font-family: 'Merriweather', Georgia, system-ui, serif;
   font-size: var(--text-base);
   line-height: 1.7;
   background-color: #bebfc2; /* soft snowy white */
@@ -12,7 +12,7 @@ body {
 
 /* Font Styling */
 @font-face {
-  font-family: 'Inter';
+  font-family: 'Merriweather';
   src: url('/fonts/Merriweather-Italic-VariableFont_opsz\,wdth\,wght.woff2')
        format('woff2');
   font-weight: 400;
@@ -20,7 +20,7 @@ body {
 }
 
 @font-face {
-  font-family: 'Inter';
+  font-family: 'Quicksand';
   src: url('/fonts/Quicksand-VariableFont_wght.woff2')
        format('woff2');
   font-weight: 700;
@@ -33,6 +33,7 @@ body {
   --scale-ratio: 1.25;
 
   /* Type scale */
+  --text-small: clamp(0.875rem, 0.85rem + 0.125vw, 0.9rem);
   --text-base: clamp(1rem, 0.9rem + 0.5vw, 1.125rem);
   --text-lg: clamp(1.25rem, 1.1rem + 0.75vw, 1.5rem);
   --text-xl: clamp(1.563rem, 1.3rem + 1.3vw, 2rem);
@@ -42,7 +43,7 @@ body {
 
 /* ========== Headings ========== */
 h1 {
-  font-family: '/fonts/Quicksand-VariableFont_wght.woff2', Georgia, system-ui, serif;
+  font-family: 'Quicksand', Georgia, system-ui, serif;
   font-size: var(--text-3xl);
   text-align: center;
   font-weight: normal;
@@ -208,7 +209,7 @@ img {
 }
 
 .poem-image figcaption {
-  font-size: 0.9rem; /* intentionally smaller than body font */
+  font-size: var(--text-small); /* intentionally smaller than body font */
   font-style: italic;
   color: #333; /* slightly lighter than main text */
   text-align: center;
